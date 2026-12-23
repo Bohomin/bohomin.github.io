@@ -1,0 +1,823 @@
+/* Bohomin Clean Site Enhancements (layered cleanly on top of base.css) */
+.media > a.bohomin-media-link {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.media > a.bohomin-media-link > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+details-modal details:not([open]) .modal__toggle-close {
+  display: none;
+}
+details-modal details[open] .modal__toggle-open {
+  display: none;
+}
+
+.collection-hero__description {
+  max-width: 100% !important;
+}
+
+.bohomin-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin-top: 2rem;
+}
+
+.bohomin-gallery__item {
+  margin: 0;
+}
+
+.bohomin-gallery__item img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--media-radius, 6px);
+}
+
+.bohomin-gallery__caption {
+  margin-top: 0.8rem;
+  font-size: 1.4rem;
+  opacity: 0.78;
+}
+
+/* Behance-style Editorial Case Study Gallery (e.g. Wine Bottle Label Design) */
+.bohomin-editorial-hero .collection-hero__text-wrapper {
+  width: 100%;
+  padding-top: 2.8rem;
+  padding-bottom: 1rem;
+}
+.bohomin-editorial-hero .collection-hero__title {
+  text-align: center;
+  margin-bottom: 1.4rem;
+}
+.bohomin-editorial-intro {
+  margin: 0 auto 3.2rem;
+  max-width: 78rem;
+  font-size: 1.6rem;
+  line-height: 1.75;
+  color: rgba(var(--color-foreground), 0.78);
+}
+.bohomin-editorial-hero .bohomin-editorial-intro {
+  text-align: center;
+}
+.bohomin-gallery--editorial {
+  max-width: 112rem;
+  margin: 0 auto;
+  gap: 1.8rem;
+}
+.bohomin-gallery--editorial .bohomin-gallery__item img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--media-radius, 6px);
+  box-shadow: 0 2px 18px rgba(37, 37, 37, 0.06);
+}
+@media screen and (max-width: 749px) {
+  .bohomin-gallery--editorial {
+    gap: 1.2rem;
+  }
+}
+
+/* Lightbox */
+.bohomin-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(20, 22, 20, 0.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 2.4rem;
+}
+
+.bohomin-lightbox.is-open {
+  display: flex;
+}
+
+.bohomin-lightbox__figure {
+  margin: 0;
+  max-width: 90vw;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bohomin-lightbox__img {
+  max-width: 90vw;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.bohomin-lightbox__caption {
+  color: #f4f4ee;
+  margin-top: 1.2rem;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.bohomin-lightbox__close,
+.bohomin-lightbox__nav {
+  position: fixed;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+
+.bohomin-lightbox__close:hover,
+.bohomin-lightbox__nav:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.bohomin-lightbox__close {
+  top: 2rem;
+  right: 2rem;
+  width: 4.4rem;
+  height: 4.4rem;
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.bohomin-lightbox__nav {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4.8rem;
+  height: 4.8rem;
+  font-size: 3rem;
+}
+
+.bohomin-lightbox__prev { left: 2rem; }
+.bohomin-lightbox__next { right: 2rem; }
+
+/* Contact & Order Status Box */
+.bohomin-form-status {
+  display: none;
+  margin-top: 1.8rem;
+  padding: 1.4rem 1.8rem;
+  border-radius: 6px;
+  background: rgba(44, 51, 47, 0.08);
+  border: 1px solid rgba(44, 51, 47, 0.24);
+  font-size: 1.5rem;
+}
+
+/* Clean Search Grid */
+.bohomin-search-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(24rem, 1fr));
+  gap: 2.4rem;
+}
+
+.bohomin-search-card {
+  border-radius: var(--product-card-corner-radius, 6px);
+  overflow: hidden;
+  transition: transform 0.18s ease;
+}
+
+.bohomin-search-card:hover {
+  transform: translateY(-2px);
+}
+
+.bohomin-search-thumb {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--product-card-corner-radius, 6px);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.bohomin-search-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bohomin-search-meta {
+  padding: 1rem 0.2rem;
+}
+
+.bohomin-search-meta h3 {
+  margin: 0.4rem 0;
+  font-size: 1.6rem;
+}
+
+.bohomin-search-badge {
+  display: inline-block;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(44, 51, 47, 0.12);
+}
+
+.bohomin-search-price {
+  font-size: 1.4rem;
+  opacity: 0.85;
+}
+
+/* Hero & Testimonials text card contrast on all viewport widths */
+.slideshow__text.banner__box:empty {
+  display: none;
+}
+.slideshow__text.banner__box:not(:empty) {
+  background: rgba(var(--color-background), 0.95) !important;
+  padding: 2.2rem 2.4rem !important;
+  border-radius: var(--text-boxes-radius, 6px);
+}
+
+/* Clean product size pills */
+.bohomin-size-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.bohomin-size-pills input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bohomin-size-pills label {
+  padding: 0.8rem 1.8rem;
+  border: 1px solid rgba(var(--color-foreground), 0.45);
+  border-radius: var(--variant-pills-radius, 40px);
+  cursor: pointer;
+  font-size: 1.4rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bohomin-size-pills input[type="radio"]:checked + label {
+  background: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  border-color: rgb(var(--color-foreground));
+}
+
+/* Studio Click-to-Edit Preview Overlay (only active inside Bohomin Studio) */
+html.studio-edit-mode [data-edit] {
+  cursor: pointer !important;
+}
+
+.studio-hover-box {
+  position: absolute;
+  pointer-events: none;
+  z-index: 99990;
+  border: 2px solid #2c6e49;
+  background: rgba(44, 110, 73, 0.08);
+  border-radius: 4px;
+  display: none;
+  transition: all 0.08s ease;
+}
+
+.studio-hover-badge {
+  position: absolute;
+  top: -24px;
+  left: -2px;
+  background: #2c6e49;
+  color: #fff;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px 4px 0 0;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.studio-quick-bar {
+  position: absolute;
+  z-index: 99995;
+  display: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100vw - 16px);
+  background: #1f2421;
+  color: #fff;
+  padding: 6px 8px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+
+.studio-quick-bar .studio-qb-title {
+  font-weight: 600;
+  color: #d6e5d8;
+  padding: 0 6px 0 4px;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.studio-quick-bar button {
+  border: 0;
+  background: #385947;
+  color: #fff;
+  padding: 4px 9px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.studio-quick-bar button:hover {
+  background: #48745c;
+}
+
+.studio-quick-bar button[data-act="close"] {
+  background: transparent;
+  color: #bbb;
+  padding: 2px 6px;
+  font-size: 15px;
+}
+
+.studio-inline-editing {
+  outline: 2px solid #2c6e49 !important;
+  outline-offset: 4px;
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: #111 !important;
+  border-radius: 4px;
+  cursor: text !important;
+}
+
+/* =========================================================
+   Wall Art Showcase Page (Bohomin Jost + Kinsey-style layout)
+   ========================================================= */
+.wall-art-page {
+  --wa-canvas: rgb(var(--color-background));
+  --wa-card-bg: rgba(var(--color-foreground), 0.045);
+  --wa-surface: rgba(255, 255, 255, 0.42);
+  background: var(--wa-canvas);
+  color: rgba(var(--color-foreground), 0.8);
+}
+.wall-art-page.wall-art-canvas-white {
+  --wa-canvas: #ffffff;
+  --wa-card-bg: #f6f6f4;
+  --wa-surface: #f7f6f0;
+}
+
+.wall-art-hero {
+  max-width: 74rem;
+  margin: 0 auto;
+  padding: 4.4rem 2.4rem 2.4rem;
+  text-align: center;
+}
+.wall-art-hero h1 {
+  margin: 0 0 1.2rem;
+  font-family: var(--font-heading-family);
+  font-size: clamp(3.2rem, 4vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: 0.06rem;
+  line-height: 1.25;
+  color: rgb(var(--color-foreground));
+}
+.wall-art-hero p {
+  margin: 0;
+  font-size: 1.65rem;
+  line-height: 1.75;
+  color: rgba(var(--color-foreground), 0.72);
+}
+
+.wall-art-layout {
+  max-width: var(--page-width, 130rem);
+  margin: 0 auto;
+  padding: 2rem 4rem 5rem;
+  display: grid;
+  grid-template-columns: 19rem minmax(0, 1fr);
+  gap: 4.4rem;
+  align-items: start;
+}
+
+.wall-art-sidebar {
+  position: sticky;
+  top: 11rem;
+  padding-top: 1.2rem;
+}
+.wall-art-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.wall-art-nav-btn {
+  background: none;
+  border: 0;
+  padding: 0.6rem 0;
+  text-align: left;
+  width: 100%;
+  font-family: var(--font-body-family);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.05rem;
+  color: rgb(var(--color-foreground));
+  opacity: 0.65;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.wall-art-nav-btn:hover,
+.wall-art-nav-btn.is-active {
+  opacity: 1;
+}
+.wall-art-nav-btn.is-active {
+  text-decoration: underline;
+  text-underline-offset: 0.45rem;
+}
+
+.wall-art-search {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.22);
+  padding-bottom: 0.5rem;
+}
+.wall-art-search svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+.wall-art-search input {
+  border: 0;
+  background: transparent;
+  width: 100%;
+  font-family: var(--font-body-family);
+  font-size: 1.45rem;
+  letter-spacing: 0.04rem;
+  color: rgb(var(--color-foreground));
+  outline: none;
+}
+
+.wall-art-sidebar-note {
+  margin-top: 2.6rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid rgba(var(--color-foreground), 0.12);
+  font-size: 1.38rem;
+  line-height: 1.65;
+  color: rgba(var(--color-foreground), 0.72);
+}
+
+.wall-art-main-top {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+.wall-art-main-top .wall-art-search {
+  margin-top: 0;
+  width: 22rem;
+}
+
+.wall-art-section {
+  margin-bottom: 5.8rem;
+}
+.wall-art-section-head {
+  text-align: center;
+  margin-bottom: 2.6rem;
+}
+.wall-art-section-head h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading-family);
+  font-size: clamp(2.4rem, 3vw, 3.2rem);
+  font-weight: 400;
+  letter-spacing: 0.06rem;
+  color: rgb(var(--color-foreground));
+}
+.wall-art-view-all {
+  background: none;
+  border: 0;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-family: var(--font-body-family);
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: 0.05rem;
+  color: rgb(var(--color-foreground));
+  opacity: 0.72;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.wall-art-view-all:hover {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 0.4rem;
+}
+
+.wall-art-carousel {
+  position: relative;
+  padding: 0 3.2rem;
+}
+.wall-art-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 8rem) / 5);
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding-bottom: 0.6rem;
+}
+.wall-art-track::-webkit-scrollbar {
+  display: none;
+}
+.wall-art-arrow {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 3.2rem;
+  height: 3.2rem;
+  border: 0;
+  background: transparent;
+  color: rgba(var(--color-foreground), 0.5);
+  font-size: 2.8rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+}
+.wall-art-arrow:hover {
+  color: rgb(var(--color-foreground));
+}
+.wall-art-arrow.prev { left: 0; }
+.wall-art-arrow.next { right: 0; }
+
+.wall-art-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3.6rem 2.4rem;
+}
+.wall-art-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4rem 2.8rem;
+}
+
+.wall-art-card {
+  display: flex;
+  flex-direction: column;
+  scroll-snap-align: start;
+  cursor: pointer;
+}
+.wall-art-thumb {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  background: var(--wa-card-bg);
+  border-radius: var(--media-radius, 6px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wall-art-thumb.ratio-square {
+  aspect-ratio: 1 / 1;
+}
+.wall-art-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.wall-art-thumb.ratio-square img {
+  object-fit: contain;
+}
+.wall-art-card:hover .wall-art-thumb img {
+  transform: scale(1.03);
+}
+
+.wall-art-qv-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4rem;
+  background: rgba(var(--color-background), 0.92);
+  color: rgb(var(--color-foreground));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  letter-spacing: 0.08rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+.wall-art-canvas-white .wall-art-qv-bar {
+  background: rgba(255, 255, 255, 0.92);
+}
+.wall-art-card:hover .wall-art-qv-bar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wall-art-card-title {
+  margin: 1.1rem 0 0;
+  font-family: var(--font-body-family);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.04rem;
+  line-height: 1.4;
+  color: rgb(var(--color-foreground));
+}
+.wall-art-grid .wall-art-card-title {
+  text-align: center;
+}
+.wall-art-hide-titles .wall-art-card-title {
+  display: none;
+}
+
+.wall-art-back-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.6rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(var(--color-foreground), 0.12);
+}
+.wall-art-back-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font-family: var(--font-body-family);
+  font-size: 1.45rem;
+  color: rgb(var(--color-foreground));
+  opacity: 0.78;
+}
+.wall-art-back-btn:hover {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 0.4rem;
+}
+
+/* Custom Request Callout */
+.wall-art-custom-wrap {
+  padding: 1rem 4rem 7rem;
+}
+.wall-art-custom-band {
+  max-width: 96rem;
+  margin: 0 auto;
+  padding: 4.4rem 3.6rem;
+  background: var(--wa-surface);
+  border: 1px solid rgba(var(--color-foreground), 0.12);
+  border-radius: var(--media-radius, 6px);
+  text-align: center;
+}
+.wall-art-custom-band h2 {
+  margin: 0 0 1.2rem;
+  font-family: var(--font-heading-family);
+  font-size: clamp(2.4rem, 3vw, 3.2rem);
+  font-weight: 400;
+  color: rgb(var(--color-foreground));
+}
+.wall-art-custom-band p {
+  max-width: 64rem;
+  margin: 0 auto 2.4rem;
+  font-size: 1.65rem;
+  line-height: 1.75;
+  color: rgba(var(--color-foreground), 0.76);
+}
+.wall-art-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+/* Quick View Modal */
+.wall-art-qv-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(20, 22, 20, 0.82);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 2.4rem;
+}
+.wall-art-qv-backdrop.is-open {
+  display: flex;
+}
+.wall-art-qv-modal {
+  background: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
+  border-radius: var(--media-radius, 6px);
+  max-width: 90rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow: auto;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3.2rem;
+  padding: 3rem;
+  position: relative;
+}
+.wall-art-qv-close {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.6rem;
+  background: none;
+  border: 0;
+  font-size: 3rem;
+  line-height: 1;
+  cursor: pointer;
+  color: rgb(var(--color-foreground));
+}
+.wall-art-qv-imgbox {
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wall-art-qv-imgbox img {
+  max-width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  display: block;
+}
+.wall-art-qv-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.2rem;
+}
+.wall-art-qv-cat {
+  font-size: 1.35rem;
+  opacity: 0.68;
+  margin: 0;
+}
+.wall-art-qv-info h2 {
+  font-family: var(--font-heading-family);
+  font-size: 2.8rem;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.25;
+}
+.wall-art-qv-desc {
+  font-size: 1.55rem;
+  opacity: 0.78;
+  line-height: 1.7;
+  margin: 0;
+}
+.wall-art-qv-note {
+  padding: 1.2rem 1.5rem;
+  background: rgba(var(--color-foreground), 0.06);
+  border-radius: 6px;
+  font-size: 1.45rem;
+  line-height: 1.6;
+}
+.wall-art-qv-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.6rem;
+}
+
+@media (max-width: 1120px) {
+  .wall-art-track { grid-auto-columns: calc((100% - 6rem) / 4); }
+  .wall-art-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+  .wall-art-layout { grid-template-columns: 1fr; gap: 2.4rem; padding: 1.6rem 1.8rem 4rem; }
+  .wall-art-sidebar { position: static; padding-top: 0; }
+  .wall-art-nav { flex-direction: row; flex-wrap: wrap; gap: 0.4rem 1.8rem; justify-content: center; }
+  .wall-art-nav-btn { width: auto; }
+  .wall-art-sidebar-note, .wall-art-main-top { display: none; }
+  .wall-art-carousel { padding: 0 2.4rem; }
+  .wall-art-track { grid-auto-columns: calc((100% - 1.6rem) / 2); gap: 1.6rem; }
+  .wall-art-grid, .wall-art-grid.cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem 1.6rem; }
+  .wall-art-custom-wrap { padding: 1rem 1.8rem 5rem; }
+  .wall-art-custom-band { padding: 3rem 2rem; }
+  .wall-art-qv-modal { grid-template-columns: 1fr; gap: 2rem; padding: 2rem; }
+}

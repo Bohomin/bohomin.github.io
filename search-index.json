@@ -1,0 +1,611 @@
+[
+  {
+    "type": "showcase",
+    "title": "Wall Art Design",
+    "category": "wall art showcase",
+    "url": "/pages/wall-art-design/index.html",
+    "price": 0,
+    "image": "assets/files/Artboard1_d57aa252-ed1d-4639-b308-c4cd3817b683_2.jpg",
+    "desc": "A showcase of original minimalist line-art prints created for living spaces. Interested in purchasing a piece, or have a custom wall art idea in mind? Get in touch and let’s bring it to life. Animals & Nature Botanicals Streets of India Vintage Objects"
+  },
+  {
+    "type": "collection",
+    "title": "Animal Illustrations (Part 1)",
+    "category": "illustrations",
+    "url": "/collections/animal-illustrations/index.html",
+    "price": 0,
+    "image": "assets/4_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Animal Illustrations (Part 2)",
+    "category": "illustrations",
+    "url": "/collections/animal-illustrations-part-2/index.html",
+    "price": 0,
+    "image": "assets/8_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Character Illustrations",
+    "category": "illustrations",
+    "url": "/collections/character-illustrations/index.html",
+    "price": 0,
+    "image": "assets/13_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Plant Illustrations (Part 1)",
+    "category": "illustrations",
+    "url": "/collections/plant-illustrations/index.html",
+    "price": 0,
+    "image": "assets/5_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Plant Illustrations (Part 2)",
+    "category": "illustrations",
+    "url": "/collections/plant-illustrations-part-2/index.html",
+    "price": 0,
+    "image": "assets/14_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Streets of India Illustrations (Part 1)",
+    "category": "illustrations",
+    "url": "/collections/streets-of-india-illustrations-part-1/index.html",
+    "price": 0,
+    "image": "assets/2_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Streets Of India Illustrations (Part 2)",
+    "category": "illustrations",
+    "url": "/collections/streets-of-india-illustrations/index.html",
+    "price": 0,
+    "image": "assets/Artboard_4_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Streets Of India Illustrations (Part 3)",
+    "category": "illustrations",
+    "url": "/collections/streets-of-india-illustrations-part-3/index.html",
+    "price": 0,
+    "image": "assets/3_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Objects Illustrations (Part 1)",
+    "category": "illustrations",
+    "url": "/collections/vintage-objects-illustrations/index.html",
+    "price": 0,
+    "image": "assets/6_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Objects Illustrations (Part 2)",
+    "category": "illustrations",
+    "url": "/collections/vintage-objects-illustrations-part-2/index.html",
+    "price": 0,
+    "image": "assets/7_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Object Illustrations (Part 3)",
+    "category": "illustrations",
+    "url": "/collections/vintage-object-illustrations-part-3/index.html",
+    "price": 0,
+    "image": "assets/9_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Object Illustrations (Part 4)",
+    "category": "illustrations",
+    "url": "/collections/vintage-object-illustrations-part-4/index.html",
+    "price": 0,
+    "image": "assets/10_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Object Illustrations (Part 5)",
+    "category": "illustrations",
+    "url": "/collections/vintage-object-illustrations-part-5/index.html",
+    "price": 0,
+    "image": "assets/11_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Vintage Object Illustrations (Part 6)",
+    "category": "illustrations",
+    "url": "/collections/vintage-object-illustrations-part-6/index.html",
+    "price": 0,
+    "image": "assets/12_2.jpg",
+    "desc": "illustrations collection"
+  },
+  {
+    "type": "collection",
+    "title": "Couple Nature Photography",
+    "category": "photography",
+    "url": "/collections/couple-nature-photography/index.html",
+    "price": 0,
+    "image": "assets/DSC04707_ad34b006-38f6-4e4c-ae57-4869fd8a0e31_2.jpg",
+    "desc": "photography collection"
+  },
+  {
+    "type": "collection",
+    "title": "Couple Street Photography",
+    "category": "photography",
+    "url": "/collections/couple-street-photography/index.html",
+    "price": 0,
+    "image": "assets/DSC04592_3fb588a1-6b00-4611-a63d-2b6fbd6110d5_2.jpg",
+    "desc": "photography collection"
+  },
+  {
+    "type": "collection",
+    "title": "Street Photography (Pune)",
+    "category": "photography",
+    "url": "/collections/street-photography-pune/index.html",
+    "price": 0,
+    "image": "assets/DSC02338_b6429392-eef0-40e3-a3c7-a0d239ba9e5c_2.jpg",
+    "desc": "photography collection"
+  },
+  {
+    "type": "collection",
+    "title": "Street Photography (Bangalore)",
+    "category": "photography",
+    "url": "/collections/street-photography-bangalore/index.html",
+    "price": 0,
+    "image": "assets/DSC00211_3629801b-65d3-43a3-80c3-a89affc8bfc6_2.jpg",
+    "desc": "photography collection"
+  },
+  {
+    "type": "collection",
+    "title": "Wine Bottle Label Design",
+    "category": "design",
+    "url": "/collections/wine-bottle-label-design/index.html",
+    "price": 0,
+    "image": "assets/wine bottle/Artboard 1.jpg",
+    "desc": "Zephyr’s is a self-initiated wine label & packaging design project for an old, family-owned seafood restaurant introducing wine from their Sonoma Valley vineyard. Incorporating an intricate fish motif with traditional minimalist typography, the identity spans Classic Ivory, Midnight Charcoal, and Vintage Kraft editions alongside bespoke gift boxes, bags, and burlap pouches."
+  },
+  {
+    "type": "collection",
+    "title": "Linocut Style Design",
+    "category": "design",
+    "url": "/collections/linocut-style-design/index.html",
+    "price": 0,
+    "image": "assets/Linocut/6.jpg",
+    "desc": "A hand-carved linocut-style icon set collection celebrating traditional culinary ingredients and cooking methods — Groundnut, Sesame, Mustard, Coconut, Olive, Sautéing, Tempering, and Frying. Crafted from pencil sketches into bold block-print illustrations and applied across packaging, postage stamps, art prints, coasters, stickers, wooden tags, and apparel."
+  },
+  {
+    "type": "product",
+    "title": "Floreans #1",
+    "category": "artwork",
+    "url": "/products/a-gentle-pause-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard17_24c4f220-043a-4b86-9c75-26e34ff1b16e_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Flower market of India",
+    "category": "artwork",
+    "url": "/products/a-man-making-a-garland-in-the-streets-of-india-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard31_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "An old lady carrying bamboo baskets in the streets of India.",
+    "category": "artwork",
+    "url": "/products/a-man-making-a-garland-in-the-streets-of-india-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard3_da447e67-801e-407e-ab54-08cc1ac5d8a8_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Streets of India #1",
+    "category": "artwork",
+    "url": "/products/a-spice-seller-on-the-streets-of-india-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard5_c7423369-1d4b-41bf-a7e1-85d8d9b513a6_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #6",
+    "category": "artwork",
+    "url": "/products/an-indian-girl-weaving-bamboo-baskets-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard34_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "A spice seller on the streets of India.",
+    "category": "artwork",
+    "url": "/products/an-old-woman-carrying-bamboo-baskets-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard4_f93d2dc6-3f19-4ddd-8fd9-6c3f138a6490_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "An Indian girl weaving bamboo baskets.",
+    "category": "artwork",
+    "url": "/products/ancient-vessels-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard33_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #3",
+    "category": "artwork",
+    "url": "/products/asterias-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard9_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "One Petal at a Time",
+    "category": "artwork",
+    "url": "/products/banana-leaf-vendor-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard28_2ec6075d-f3c0-4e9c-b3a1-4c12e12a8709_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Orchid #2",
+    "category": "artwork",
+    "url": "/products/bracken-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard24_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #5",
+    "category": "artwork",
+    "url": "/products/carota-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard13_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Singer sewing machine",
+    "category": "artwork",
+    "url": "/products/cassette-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard15_1a554ab7-1709-4f9a-90a2-d362b77bffd9_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Orchid #1",
+    "category": "artwork",
+    "url": "/products/celestial-globe-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard16_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Asterias",
+    "category": "artwork",
+    "url": "/products/couch-potatos-dream-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard8_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Libellula",
+    "category": "artwork",
+    "url": "/products/fisch-1-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard4_546a6e30-cf53-42f7-ab24-91069f354f85_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Testudo",
+    "category": "artwork",
+    "url": "/products/fisch-1-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard5_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Couch Potato's Dream",
+    "category": "artwork",
+    "url": "/products/fisch-2-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard7_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #4",
+    "category": "artwork",
+    "url": "/products/fisch-3-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard10_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Pitcher",
+    "category": "artwork",
+    "url": "/products/fisch-4-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard11_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Selachii",
+    "category": "artwork",
+    "url": "/products/fisch-5-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard14_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Lost in the News",
+    "category": "artwork",
+    "url": "/products/floreans-2-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard26_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Praying Mantis",
+    "category": "artwork",
+    "url": "/products/floreans-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard1_d57aa252-ed1d-4639-b308-c4cd3817b683_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Streets of India #4",
+    "category": "artwork",
+    "url": "/products/flower-market-2-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard12_27aed0a6-807d-49c3-ad57-36e0ef040bda_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Ancient Vessels",
+    "category": "artwork",
+    "url": "/products/flower-market-of-india-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard32_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #1",
+    "category": "artwork",
+    "url": "/products/helix-aspersa-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard3_cbd4686b-fdac-4d71-837f-34997017ed2b_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Hey! Join the queue!",
+    "category": "artwork",
+    "url": "/products/helmet-lady-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard8_4353c243-ea23-48a8-8253-9e147ceaa59e_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Streets of India #2",
+    "category": "artwork",
+    "url": "/products/hey-join-the-queue-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard9_9c07cf73-4c07-4030-8718-6bd0eb040688_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Banana Leaf Vendor",
+    "category": "artwork",
+    "url": "/products/lost-in-the-news-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard27_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Orchid #3",
+    "category": "artwork",
+    "url": "/products/one-petal-at-a-time-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard29_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Floreans #2",
+    "category": "artwork",
+    "url": "/products/orchid-1-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard25_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "A man making a garland in the streets of India.",
+    "category": "artwork",
+    "url": "/products/orchid-3-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard30_1570ef07-6034-4c4e-b067-a220dff4741b_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Bracken",
+    "category": "artwork",
+    "url": "/products/orchid-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard23_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Carota",
+    "category": "artwork",
+    "url": "/products/pitcher-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard12_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Helix aspersa",
+    "category": "artwork",
+    "url": "/products/praying-mantis-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard2_5982c67f-34b5-4e97-b691-182de6f349bc_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Helmet Lady",
+    "category": "artwork",
+    "url": "/products/sea-dog-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard7_cfcb3932-c960-4c1a-920f-881505245060_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Celestial Globe",
+    "category": "artwork",
+    "url": "/products/selachii-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard15_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Streets of India #3",
+    "category": "artwork",
+    "url": "/products/streets-of-india-2-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard10_405b2df9-db47-41a1-afb4-1324226e7251_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Flower market #2",
+    "category": "artwork",
+    "url": "/products/streets-of-india-3-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard11_428b594d-4646-4608-963f-37b32c9f165e_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Tea Pot",
+    "category": "artwork",
+    "url": "/products/streets-of-india-4-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard13_fcff8b71-679c-44cc-bbb4-2324f2958a09_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Sea Dog",
+    "category": "artwork",
+    "url": "/products/streets-of-india-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard6_083e1ab6-af8c-4586-96f9-bb2e935fa077_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Cassette",
+    "category": "artwork",
+    "url": "/products/tea-pot-copy-1/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard14_3c3197ce-6581-468e-be46-55a8e237245a_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  },
+  {
+    "type": "product",
+    "title": "Fisch #2",
+    "category": "artwork",
+    "url": "/products/testudo-copy/index.html",
+    "price": 15000,
+    "currency": "Rs.",
+    "image": "assets/files/Artboard6_2.jpg",
+    "desc": "Transform your home with elegant line art as wall decor, starting from just Rs.399 with free delivery. Browse our curated collection and fin"
+  }
+]
